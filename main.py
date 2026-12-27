@@ -10,7 +10,7 @@ LINE = (
 
 
 def main():
-    # One more replay, same as the last nine years of them.
+    # Replay number ten thousand, still braced for that riff.
     folder = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(folder, exist_ok=True)
     with open(os.path.join(folder, "entry.txt"), "w", encoding="utf-8", newline="\n") as handle:
